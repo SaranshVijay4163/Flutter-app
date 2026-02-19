@@ -1,0 +1,84 @@
+name: slider
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  carousel_slider: ^5.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/logo.png"
+
+  # dev_dependencies:
+  # flutter_native_splash: ^2.2.16 # Use the latest version
+  # # color: "#ffffff" # Background color of the splash screen
+  # image: assets/logo.png # Your logo/image for the splash screen
+  # android: true # Enable for Android
+  # ios: true # Enable for iOS
+  # fullscreen: true # Make the splash screen fullscreen
+
+# flutter_native_splash:
+  
+
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/Deligence-logo-file-1-600x208-1-300x104.webp
+    - assets/banner.jpg
+    - assets/image.png
+    - assets/Image1.jpg
+    - assets/image2.jpg
+    - assets/map_right_pic.jpg
+    - assets/round_pic1.jpg
+    - assets/round_pic3.jpg
+    - assets/0001.jpg 
+    - assets/0002.jpg 
+    - assets/0003.jpg
+    - assets/0004.jpg
+    - assets/0005.jpg 
+    - assets/0006.jpg
+    - assets/0007.jpg
+    - assets/0008.jpg
+    - assets/0009.jpg
+    - assets/0010.jpg
+    - assets/0011.jpg
+    - assets/0012.jpg
+    - assets/0013.jpg
+    - assets/0014.jpg
+    - assets/0015.jpg
+    - assets/0016.jpg
+    - assets/0017.jpg
+    - assets/0018.jpg
+    - assets/0019.jpg
+    - assets/0020.jpg
+    - assets/0021.jpg
+    - assets/0022.jpg
+    - assets/0023.jpg
+    - assets/0024.jpg
+    - assets/logo.png
+    - assets/back.jpg
+    - assets/Senate.jpg
+    - assets/slider-01.jpg 
+    - assets/slider-02.jpg 
+    - assets/slider-04.jpg 
+    - assets/slider-07.jpg 
+    - assets/slider-08.jpg
+  
